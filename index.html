@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VTEKE ELEKTRONİK MAAŞ HESAPLAMA SİSTEMİ</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>VTEKE ELEKTRONİK<br>MAAŞ HESAPLAMA SİSTEMİ</h1>
+
+<h2>Girdi Bilgileri</h2>
+
+<label>Net Maaş (TL)</label>
+<input id="netMaas" type="number">
+
+<label>Yemek Bedeli (Günlük)</label>
+<input id="yemek" type="number" value="225">
+
+<label>Yol Bedeli (Günlük)</label>
+<input id="yol" type="number" value="168">
+
+<label>Fazla Mesai Gün</label>
+<input id="fazlaGun" type="number" value="0">
+
+<label>Fazla Mesai Saat</label>
+<input id="fazlaSaat" type="number" value="0">
+
+<label>Devamsızlık Gün</label>
+<input id="devGun" type="number" value="0">
+
+<label>Devamsızlık Saat</label>
+<input id="devSaat" type="number" value="0">
+
+<label>Resmi Tatil Gün</label>
+<input id="tatil" type="number" value="0">
+
+<label>Ay</label>
+<input id="ay" type="number">
+
+<label>Yıl</label>
+<input id="yil" type="number">
+
+<button onclick="hesapla()">HESAPLA</button>
+<button onclick="pdf()">PDF İNDİR</button>
+
+<h2>Sonuç</h2>
+
+<div id="sonuc"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
